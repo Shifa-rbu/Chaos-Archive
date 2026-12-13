@@ -1,0 +1,81 @@
+{
+  "query": "bengaluru",
+  "events": [
+    {
+      "id": "e0000006-0000-4000-8000-000000000006",
+      "slug": "bengaluru-ai-jam",
+      "title": "Bengaluru AI Jam",
+      "event_date": "2025-11-22",
+      "event_end_date": "2025-11-23",
+      "location": "Bengaluru",
+      "description": "Two days, one notes-summarizer for lecture recordings, and a demo that worked on the third try.",
+      "notes": "Shifa presented; the judges asked about offline mode.",
+      "created_at": "2025-11-21T18:30:00Z",
+      "updated_at": "2025-11-24T09:12:40Z"
+    }
+  ],
+  "media": [
+    {
+      "id": "a0000087-0000-4000-8000-000000000087",
+      "event_id": "e0000006-0000-4000-8000-000000000006",
+      "kind": "photo",
+      "mime": "image/jpeg",
+      "bytes": 2650806,
+      "width": 2560,
+      "height": 1440,
+      "duration_ms": null,
+      "caption": "The roadmap we ignored by hour six",
+      "created_at": "2025-11-23T23:09:50Z",
+      "thumb_url": "https://mock.chaos-archive.example/thumbs/a0000087-0000-4000-8000-000000000087.jpg",
+      "event_title": "Bengaluru AI Jam",
+      "event_date": "2025-11-22",
+      "location": "Bengaluru",
+      "semester": "Fall 2025"
+    },
+    {
+      "id": "a0000083-0000-4000-8000-000000000083",
+      "event_id": "e0000006-0000-4000-8000-000000000006",
+      "kind": "photo",
+      "mime": "image/webp",
+      "bytes": 3607346,
+      "width": 4032,
+      "height": 3024,
+      "duration_ms": null,
+      "caption": "Judges leaning in at our table",
+      "created_at": "2025-11-23T21:46:18Z",
+      "thumb_url": "https://mock.chaos-archive.example/thumbs/a0000083-0000-4000-8000-000000000083.jpg",
+      "event_title": "Bengaluru AI Jam",
+      "event_date": "2025-11-22",
+      "location": "Bengaluru",
+      "semester": "Fall 2025"
+    },
+    {
+      "id": "a000006f-0000-4000-8000-00000000006f",
+      "event_id": "e0000006-0000-4000-8000-000000000006",
+      "kind": "photo",
+      "mime": "image/webp",
+      "bytes": 2659753,
+      "width": 2560,
+      "height": 1440,
+      "duration_ms": null,
+      "caption": "Judges leaning in at our table",
+      "created_at": "2025-11-23T21:31:53Z",
+      "thumb_url": "https://mock.chaos-archive.example/thumbs/a000006f-0000-4000-8000-00000000006f.jpg",
+      "event_title": "Bengaluru AI Jam",
+      "event_date": "2025-11-22",
+      "location": "Bengaluru",
+      "semester": "Fall 2025"
+    }
+  ],
+  "moments": [
+    {
+      "id": "d0000003-0000-4000-8000-000000000003",
+      "title": "Judges asked about offline mode",
+      "body": "Shifa had exactly one slide for it. It was the right slide.",
+      "occurred_on": "2025-11-22",
+      "created_at": "2025-11-23T07:45:10Z",
+      "updated_at": "2025-11-23T07:45:10Z"
+    }
+  ],
+  "total": 5
+}

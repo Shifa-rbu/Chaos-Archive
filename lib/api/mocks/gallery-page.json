@@ -1,0 +1,280 @@
+{
+  "items": [
+    {
+      "id": "a00000b3-0000-4000-8000-0000000000b3",
+      "event_id": "e0000009-0000-4000-8000-000000000009",
+      "kind": "photo",
+      "mime": "image/webp",
+      "bytes": 6470037,
+      "width": 3024,
+      "height": 4032,
+      "duration_ms": null,
+      "caption": "Group selfie outside the venue gate in Nagpur",
+      "created_at": "2026-04-26T21:52:48Z",
+      "thumb_url": "https://mock.chaos-archive.example/thumbs/a00000b3-0000-4000-8000-0000000000b3.jpg",
+      "event_title": "Chaos Finale Hack",
+      "event_date": "2026-04-25",
+      "location": "Nagpur",
+      "semester": "Spring 2026"
+    },
+    {
+      "id": "a00000b5-0000-4000-8000-0000000000b5",
+      "event_id": "e0000009-0000-4000-8000-000000000009",
+      "kind": "photo",
+      "mime": "image/jpeg",
+      "bytes": 3641694,
+      "width": 1920,
+      "height": 1080,
+      "duration_ms": null,
+      "caption": "The team name we regret choosing",
+      "created_at": "2026-04-26T21:23:45Z",
+      "thumb_url": "https://mock.chaos-archive.example/thumbs/a00000b5-0000-4000-8000-0000000000b5.jpg",
+      "event_title": "Chaos Finale Hack",
+      "event_date": "2026-04-25",
+      "location": "Nagpur",
+      "semester": "Spring 2026"
+    },
+    {
+      "id": "a00000b8-0000-4000-8000-0000000000b8",
+      "event_id": "e0000009-0000-4000-8000-000000000009",
+      "kind": "document",
+      "mime": "application/pdf",
+      "bytes": 809471,
+      "width": null,
+      "height": null,
+      "duration_ms": null,
+      "caption": null,
+      "created_at": "2026-04-26T20:32:58Z",
+      "thumb_url": "https://mock.chaos-archive.example/thumbs/a00000b8-0000-4000-8000-0000000000b8.jpg",
+      "event_title": "Chaos Finale Hack",
+      "event_date": "2026-04-25",
+      "location": "Nagpur",
+      "semester": "Spring 2026"
+    },
+    {
+      "id": "a00000c1-0000-4000-8000-0000000000c1",
+      "event_id": "e0000009-0000-4000-8000-000000000009",
+      "kind": "photo",
+      "mime": "image/webp",
+      "bytes": 5431303,
+      "width": 4032,
+      "height": 3024,
+      "duration_ms": null,
+      "caption": "Final commit pushed with ninety seconds to spare",
+      "created_at": "2026-04-26T16:55:18Z",
+      "thumb_url": "https://mock.chaos-archive.example/thumbs/a00000c1-0000-4000-8000-0000000000c1.jpg",
+      "event_title": "Chaos Finale Hack",
+      "event_date": "2026-04-25",
+      "location": "Nagpur",
+      "semester": "Spring 2026"
+    },
+    {
+      "id": "a00000c8-0000-4000-8000-0000000000c8",
+      "event_id": "e0000009-0000-4000-8000-000000000009",
+      "kind": "photo",
+      "mime": "image/jpeg",
+      "bytes": 1525469,
+      "width": 4032,
+      "height": 3024,
+      "duration_ms": null,
+      "caption": "Backup demo video saved the day",
+      "created_at": "2026-04-26T13:35:42Z",
+      "thumb_url": "https://mock.chaos-archive.example/thumbs/a00000c8-0000-4000-8000-0000000000c8.jpg",
+      "event_title": "Chaos Finale Hack",
+      "event_date": "2026-04-25",
+      "location": "Nagpur",
+      "semester": "Spring 2026"
+    },
+    {
+      "id": "a00000bc-0000-4000-8000-0000000000bc",
+      "event_id": "e0000009-0000-4000-8000-000000000009",
+      "kind": "document",
+      "mime": "application/pdf",
+      "bytes": 1230663,
+      "width": null,
+      "height": null,
+      "duration_ms": null,
+      "caption": "Team registration confirmation for Chaos Finale Hack",
+      "created_at": "2026-04-26T13:06:52Z",
+      "thumb_url": "https://mock.chaos-archive.example/thumbs/a00000bc-0000-4000-8000-0000000000bc.jpg",
+      "event_title": "Chaos Finale Hack",
+      "event_date": "2026-04-25",
+      "location": "Nagpur",
+      "semester": "Spring 2026"
+    },
+    {
+      "id": "a00000bb-0000-4000-8000-0000000000bb",
+      "event_id": "e0000009-0000-4000-8000-000000000009",
+      "kind": "photo",
+      "mime": "image/webp",
+      "bytes": 996264,
+      "width": 1920,
+      "height": 1080,
+      "duration_ms": null,
+      "caption": "Standup at 3 a.m. and nobody is standing",
+      "created_at": "2026-04-26T12:58:26Z",
+      "thumb_url": "https://mock.chaos-archive.example/thumbs/a00000bb-0000-4000-8000-0000000000bb.jpg",
+      "event_title": "Chaos Finale Hack",
+      "event_date": "2026-04-25",
+      "location": "Nagpur",
+      "semester": "Spring 2026"
+    },
+    {
+      "id": "a00000ba-0000-4000-8000-0000000000ba",
+      "event_id": "e0000009-0000-4000-8000-000000000009",
+      "kind": "photo",
+      "mime": "image/jpeg",
+      "bytes": 3099710,
+      "width": 4032,
+      "height": 3024,
+      "duration_ms": null,
+      "caption": "Night-market dinner in Nagpur",
+      "created_at": "2026-04-26T10:14:03Z",
+      "thumb_url": "https://mock.chaos-archive.example/thumbs/a00000ba-0000-4000-8000-0000000000ba.jpg",
+      "event_title": "Chaos Finale Hack",
+      "event_date": "2026-04-25",
+      "location": "Nagpur",
+      "semester": "Spring 2026"
+    },
+    {
+      "id": "a00000bd-0000-4000-8000-0000000000bd",
+      "event_id": "e0000009-0000-4000-8000-000000000009",
+      "kind": "video",
+      "mime": "video/mp4",
+      "bytes": 12028872,
+      "width": 1920,
+      "height": 1080,
+      "duration_ms": 37089,
+      "caption": "Platform wait after the closing ceremony",
+      "created_at": "2026-04-26T10:04:37Z",
+      "thumb_url": "https://mock.chaos-archive.example/thumbs/a00000bd-0000-4000-8000-0000000000bd.jpg",
+      "event_title": "Chaos Finale Hack",
+      "event_date": "2026-04-25",
+      "location": "Nagpur",
+      "semester": "Spring 2026"
+    },
+    {
+      "id": "a00000b4-0000-4000-8000-0000000000b4",
+      "event_id": "e0000009-0000-4000-8000-000000000009",
+      "kind": "photo",
+      "mime": "image/jpeg",
+      "bytes": 4471618,
+      "width": 4032,
+      "height": 3024,
+      "duration_ms": null,
+      "caption": "Backup demo video saved the day",
+      "created_at": "2026-04-26T09:02:20Z",
+      "thumb_url": "https://mock.chaos-archive.example/thumbs/a00000b4-0000-4000-8000-0000000000b4.jpg",
+      "event_title": "Chaos Finale Hack",
+      "event_date": "2026-04-25",
+      "location": "Nagpur",
+      "semester": "Spring 2026"
+    },
+    {
+      "id": "a00000c0-0000-4000-8000-0000000000c0",
+      "event_id": "e0000009-0000-4000-8000-000000000009",
+      "kind": "photo",
+      "mime": "image/webp",
+      "bytes": 2869704,
+      "width": 4032,
+      "height": 3024,
+      "duration_ms": null,
+      "caption": "Whiteboard full of half-erased architecture arrows at Chaos Finale Hack",
+      "created_at": "2026-04-25T23:54:30Z",
+      "thumb_url": "https://mock.chaos-archive.example/thumbs/a00000c0-0000-4000-8000-0000000000c0.jpg",
+      "event_title": "Chaos Finale Hack",
+      "event_date": "2026-04-25",
+      "location": "Nagpur",
+      "semester": "Spring 2026"
+    },
+    {
+      "id": "a00000b6-0000-4000-8000-0000000000b6",
+      "event_id": "e0000009-0000-4000-8000-000000000009",
+      "kind": "photo",
+      "mime": "image/jpeg",
+      "bytes": 3128214,
+      "width": 4032,
+      "height": 3024,
+      "duration_ms": null,
+      "caption": "Prototype running on exactly one working laptop",
+      "created_at": "2026-04-25T17:32:45Z",
+      "thumb_url": "https://mock.chaos-archive.example/thumbs/a00000b6-0000-4000-8000-0000000000b6.jpg",
+      "event_title": "Chaos Finale Hack",
+      "event_date": "2026-04-25",
+      "location": "Nagpur",
+      "semester": "Spring 2026"
+    }
+  ],
+  "next_cursor": "c_12",
+  "total": 200,
+  "facets": {
+    "years": [
+      {
+        "value": "2026",
+        "count": 65
+      },
+      {
+        "value": "2025",
+        "count": 135
+      }
+    ],
+    "semesters": [
+      {
+        "value": "Spring 2026",
+        "count": 65
+      },
+      {
+        "value": "Fall 2025",
+        "count": 69
+      },
+      {
+        "value": "Spring 2025",
+        "count": 66
+      }
+    ],
+    "locations": [
+      {
+        "value": "Nagpur",
+        "count": 67
+      },
+      {
+        "value": "Bengaluru",
+        "count": 25
+      },
+      {
+        "value": "Hyderabad",
+        "count": 23
+      },
+      {
+        "value": "Indore",
+        "count": 22
+      },
+      {
+        "value": "Pune",
+        "count": 22
+      },
+      {
+        "value": "Raipur",
+        "count": 21
+      },
+      {
+        "value": "Mumbai",
+        "count": 20
+      }
+    ],
+    "kinds": [
+      {
+        "value": "photo",
+        "count": 145
+      },
+      {
+        "value": "video",
+        "count": 39
+      },
+      {
+        "value": "document",
+        "count": 16
+      }
+    ]
+  }
+}

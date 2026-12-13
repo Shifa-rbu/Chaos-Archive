@@ -1,0 +1,67 @@
+{
+  "items": [
+    {
+      "type": "media",
+      "id": "a0000015-0000-4000-8000-000000000015",
+      "title": "HackNagpur 24",
+      "caption": "Third chai of the night, Nagpur edition",
+      "date": "2025-02-15",
+      "thumb_url": "https://mock.chaos-archive.example/thumbs/a0000015-0000-4000-8000-000000000015.jpg",
+      "event_id": "e0000001-0000-4000-8000-000000000001"
+    },
+    {
+      "type": "event",
+      "id": "e0000004-0000-4000-8000-000000000004",
+      "title": "Hyderabad Build Week",
+      "caption": "Fall semester opener: a study-group matcher, biryani at midnight, and one very stubborn database migration.",
+      "date": "2025-09-13",
+      "thumb_url": "https://mock.chaos-archive.example/thumbs/a0000044-0000-4000-8000-000000000044.jpg",
+      "event_id": "e0000004-0000-4000-8000-000000000004"
+    },
+    {
+      "type": "moment",
+      "id": "d0000002-0000-4000-8000-000000000002",
+      "title": "Missed the last metro in Pune",
+      "caption": "We split one auto four ways and still argued about whose turn it was to pay.",
+      "date": "2025-03-23",
+      "thumb_url": null,
+      "event_id": null
+    },
+    {
+      "type": "media",
+      "id": "a0000091-0000-4000-8000-000000000091",
+      "title": "Indore DevJam",
+      "caption": "Prototype running on exactly one working laptop",
+      "date": "2026-02-07",
+      "thumb_url": "https://mock.chaos-archive.example/thumbs/a0000091-0000-4000-8000-000000000091.jpg",
+      "event_id": "e0000007-0000-4000-8000-000000000007"
+    },
+    {
+      "type": "media",
+      "id": "a0000041-0000-4000-8000-000000000041",
+      "title": "Mumbai Techfest Hack",
+      "caption": "Group selfie outside the venue gate in Mumbai",
+      "date": "2025-04-12",
+      "thumb_url": "https://mock.chaos-archive.example/thumbs/a0000041-0000-4000-8000-000000000041.jpg",
+      "event_id": "e0000003-0000-4000-8000-000000000003"
+    },
+    {
+      "type": "moment",
+      "id": "d0000005-0000-4000-8000-000000000005",
+      "title": "First merged pull request",
+      "caption": "A one-line typo fix, celebrated like a product launch.",
+      "date": "2026-03-14",
+      "thumb_url": null,
+      "event_id": null
+    },
+    {
+      "type": "media",
+      "id": "a0000060-0000-4000-8000-000000000060",
+      "title": "Smart Campus Jam",
+      "caption": "Final commit pushed with ninety seconds to spare",
+      "date": "2025-10-18",
+      "thumb_url": "https://mock.chaos-archive.example/thumbs/a0000060-0000-4000-8000-000000000060.jpg",
+      "event_id": "e0000005-0000-4000-8000-000000000005"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+[
+  {
+    "id": "e0000001-0000-4000-8000-000000000001",
+    "slug": "hacknagpur-24",
+    "title": "HackNagpur 24",
+    "event_date": "2025-02-15",
+    "event_end_date": "2025-02-16",
+    "location": "Nagpur",
+    "description": "Our first hackathon together: 24 hours, one borrowed whiteboard, and a campus-bus tracker nobody asked for.",
+    "notes": "Team name was decided at 1 a.m. and never recovered.",
+    "created_at": "2025-02-14T18:30:00Z",
+    "updated_at": "2025-02-17T09:12:40Z"
+  },
+  {
+    "id": "e0000002-0000-4000-8000-000000000002",
+    "slug": "pune-codesprint",
+    "title": "Pune CodeSprint",
+    "event_date": "2025-03-22",
+    "event_end_date": "2025-03-23",
+    "location": "Pune",
+    "description": "Overnight train to Pune, a fee-splitting app prototype, and the best misal pav of the semester.",
+    "notes": "Second place in the fintech track.",
+    "created_at": "2025-03-21T18:30:00Z",
+    "updated_at": "2025-03-24T09:12:40Z"
+  },
+  {
+    "id": "e0000003-0000-4000-8000-000000000003",
+    "slug": "mumbai-techfest-hack",
+    "title": "Mumbai Techfest Hack",
+    "event_date": "2025-04-12",
+    "event_end_date": null,
+    "location": "Mumbai",
+    "description": "One-day sprint inside a very loud festival hall. We built a lost-and-found board for hostels.",
+    "notes": null,
+    "created_at": "2025-04-11T18:30:00Z",
+    "updated_at": "2025-04-13T09:12:40Z"
+  },
+  {
+    "id": "e0000004-0000-4000-8000-000000000004",
+    "slug": "hyderabad-build-week",
+    "title": "Hyderabad Build Week",
+    "event_date": "2025-09-13",
+    "event_end_date": "2025-09-14",
+    "location": "Hyderabad",
+    "description": "Fall semester opener: a study-group matcher, biryani at midnight, and one very stubborn database migration.",
+    "notes": "Khudaija fixed the migration at 4 a.m.",
+    "created_at": "2025-09-12T18:30:00Z",
+    "updated_at": "2025-09-15T09:12:40Z"
+  },
+  {
+    "id": "e0000005-0000-4000-8000-000000000005",
+    "slug": "smart-campus-jam",
+    "title": "Smart Campus Jam",
+    "event_date": "2025-10-18",
+    "event_end_date": null,
+    "location": "Nagpur",
+    "description": "Home-city jam on campus infrastructure. We mapped every broken tube light in the hostel block.",
+    "notes": null,
+    "created_at": "2025-10-17T18:30:00Z",
+    "updated_at": "2025-10-19T09:12:40Z"
+  },
+  {
+    "id": "e0000006-0000-4000-8000-000000000006",
+    "slug": "bengaluru-ai-jam",
+    "title": "Bengaluru AI Jam",
+    "event_date": "2025-11-22",
+    "event_end_date": "2025-11-23",
+    "location": "Bengaluru",
+    "description": "Two days, one notes-summarizer for lecture recordings, and a demo that worked on the third try.",
+    "notes": "Shifa presented; the judges asked about offline mode.",
+    "created_at": "2025-11-21T18:30:00Z",
+    "updated_at": "2025-11-24T09:12:40Z"
+  },
+  {
+    "id": "e0000007-0000-4000-8000-000000000007",
+    "slug": "indore-devjam",
+    "title": "Indore DevJam",
+    "event_date": "2026-02-07",
+    "event_end_date": "2026-02-08",
+    "location": "Indore",
+    "description": "Spring 2026 kickoff. We shipped an attendance-streak tracker and ate poha at every possible hour.",
+    "notes": null,
+    "created_at": "2026-02-06T18:30:00Z",
+    "updated_at": "2026-02-09T09:12:40Z"
+  },
+  {
+    "id": "e0000008-0000-4000-8000-000000000008",
+    "slug": "raipur-open-source-sprint",
+    "title": "Raipur Open Source Sprint",
+    "event_date": "2026-03-14",
+    "event_end_date": null,
+    "location": "Raipur",
+    "description": "A calmer day of pull requests, first-time contributors, and stickers on every laptop lid.",
+    "notes": "Three merged PRs between us.",
+    "created_at": "2026-03-13T18:30:00Z",
+    "updated_at": "2026-03-15T09:12:40Z"
+  },
+  {
+    "id": "e0000009-0000-4000-8000-000000000009",
+    "slug": "chaos-finale-hack",
+    "title": "Chaos Finale Hack",
+    "event_date": "2026-04-25",
+    "event_end_date": "2026-04-26",
+    "location": "Nagpur",
+    "description": "The last hackathon of the third semester, back home in Nagpur, with the whole archive idea born at 2 a.m.",
+    "notes": "This is where The Chaos Archive started.",
+    "created_at": "2026-04-24T18:30:00Z",
+    "updated_at": "2026-04-27T09:12:40Z"
+  }
+]
